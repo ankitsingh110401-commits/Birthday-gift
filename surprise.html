@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Surprise Gift!</title>
+<style>
+body{margin:0;padding:0;font-family:Arial;text-align:center;background:linear-gradient(to right,#ff9a9e,#fad0c4);}
+h1{color:#fff;padding:20px;}
+button{padding:10px 20px;font-size:1.2em;margin:10px;border:none;border-radius:10px;background-color:#ff6f61;color:#fff;cursor:pointer;}
+#gift{display:none;margin-top:20px;}
+#gift img{width:200px;}
+</style>
+</head>
+<body>
+
+<h1>🎁 Click to Reveal Your Surprise 🎁</h1>
+
+<button id="reveal-btn">Reveal Gift</button>
+
+<div id="gift">
+<h2>🎉 Surprise! You Got a Cake 🍰 🎉</h2>
+<img src="https://img.sanishtech.com/u/4cb276ab8dd1827a95df8df19ce3ec3b.jpg" alt="Cake">
+</div>
+
+<button onclick="window.location='index.html'">Back to Home</button>
+
+<script>
+document.getElementById('reveal-btn').addEventListener('click',function(){
+    document.getElementById('gift').style.display='block';
+});
+</script>
+
+</body>
+</html>

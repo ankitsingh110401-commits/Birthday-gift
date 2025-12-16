@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Photo Gallery</title>
+<style>
+body{margin:0;padding:0;font-family:Arial;text-align:center;background:linear-gradient(to right,#ff9a9e,#fad0c4);}
+h1{color:#fff;padding:20px;}
+button{padding:10px 20px;font-size:1.2em;margin:10px;border:none;border-radius:10px;background-color:#ff6f61;color:#fff;cursor:pointer;}
+.gallery{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;padding:20px;}
+.gallery img{width:150px;height:150px;object-fit:cover;border-radius:10px;transition: transform 0.3s;}
+.gallery img:hover{transform:scale(1.1);}
+</style>
+</head>
+<body>
+
+<h1>🎁 Memories of Golu 🎁</h1>
+
+<div class="gallery">
+    <img src="https://img.sanishtech.com/u/d303a0058e7c55e2da5fe3f25a4cdbdf.jpg" alt="Photo 1">
+    <img src="https://img.sanishtech.com/u/4e688b9934aa2589b4e76c139876b2d1.jpg" alt="Photo 2">
+    <img src="https://img.sanishtech.com/u/772fe035f93296db409348fcbb37dbad.jpg" alt="Photo 3">
+    <img src="https://img.sanishtech.com/u/787ac5f13e5e039a38106f1e917f35ea.jpg" alt="Photo 4">
+</div>
+
+<button onclick="window.location='index.html'">Back to Home</button>
+
+</body>
+</html>

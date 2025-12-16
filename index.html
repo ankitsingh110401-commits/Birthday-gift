@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Golu!</title>
+<style>
+body{margin:0;padding:0;font-family:Arial;text-align:center;background:linear-gradient(to right,#ff9a9e,#fad0c4);}
+h1{color:#fff;padding:20px;}
+button{padding:10px 20px;font-size:1.2em;margin:10px;border:none;border-radius:10px;background-color:#ff6f61;color:#fff;cursor:pointer;}
+</style>
+</head>
+<body>
+
+<h1>🎉 Happy Birthday Golu! 🎉</h1>
+<p>May your day be full of joy & surprises!</p>
+
+<audio controls autoplay loop>
+    <source src="https://image2url.com/audio/1765880310072-f5f34f0e-4d18-49db-a327-be2f8bfc6a52.mp3">
+</audio>
+
+<div>
+    <button onclick="window.location='gallery.html'">Photo Gallery</button>
+    <button onclick="window.location='wishes.html'">Birthday Wishes</button>
+    <button onclick="window.location='surprise.html'">Surprise Gift</button>
+</div>
+
+<script>
+// Simple Confetti
+for(let i=0;i<100;i++){
+    const conf = document.createElement('div');
+    conf.style.position='absolute';
+    conf.style.width='10px'; conf.style.height='10px';
+    conf.style.background='hsl('+Math.random()*360+',100%,50%)';
+    conf.style.top=Math.random()*window.innerHeight+'px';
+    conf.style.left=Math.random()*window.innerWidth+'px';
+    conf.style.borderRadius='50%';
+    document.body.appendChild(conf);
+    let top=parseFloat(conf.style.top);
+    setInterval(()=>{top+=1;if(top>window.innerHeight)top=0;conf.style.top=top+'px';},20);
+}
+</script>
+
+</body>
+</html>
